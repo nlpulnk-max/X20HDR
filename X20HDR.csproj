@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DebugType>none</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=/_/src</PathMap>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\X20HDR.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Company>X20HDR</Company>
+    <Product>X20HDR</Product>
+    <Description>X20 brightness compensation (Go2HDR WPF fork)</Description>
+    <Copyright>Copyright © 2025 Go2HDR Contributors</Copyright>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);CA1822;CA1859</NoWarn>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+    <PackageReference Include="System.Management" Version="10.0.15" />
+    <PackageReference Include="WPF-UI" Version="4.3.0" />
+    <PackageReference Include="WPF-UI.Abstractions" Version="4.3.0" />
+    <PackageReference Include="WPF-UI.DependencyInjection" Version="4.3.0" />
+    <PackageReference Include="WPF-UI.Tray" Version="4.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\X20HDR.ico" />
+    <Resource Include="X20HDR.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="X20HDR.Tests\**\*.cs" />
+    <EmbeddedResource Remove="X20HDR.Tests\**\*" />
+    <None Remove="X20HDR.Tests\**\*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="LICENSE;THIRD-PARTY-NOTICES.md;third-party\**\*" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,102 @@
+Windows screen brightness,Luminance (nits),UI rounded (nits),Data type
+0,5.600,6,measured
+1,6.504,7,linear interpolation
+2,7.408,7,linear interpolation
+3,8.312,8,linear interpolation
+4,9.216,9,linear interpolation
+5,10.120,10,linear interpolation
+6,11.024,11,linear interpolation
+7,11.928,12,linear interpolation
+8,12.832,13,linear interpolation
+9,13.736,14,linear interpolation
+10,14.640,15,measured
+11,16.176,16,linear interpolation
+12,17.712,18,linear interpolation
+13,19.248,19,linear interpolation
+14,20.784,21,linear interpolation
+15,22.320,22,linear interpolation
+16,23.856,24,linear interpolation
+17,25.392,25,linear interpolation
+18,26.928,27,linear interpolation
+19,28.464,28,linear interpolation
+20,30.000,30,measured
+21,32.500,33,linear interpolation
+22,35.000,35,linear interpolation
+23,37.500,38,linear interpolation
+24,40.000,40,linear interpolation
+25,42.500,43,linear interpolation
+26,45.000,45,linear interpolation
+27,47.500,48,linear interpolation
+28,50.000,50,linear interpolation
+29,52.500,53,linear interpolation
+30,55.000,55,measured
+31,58.600,59,linear interpolation
+32,62.200,62,linear interpolation
+33,65.800,66,linear interpolation
+34,69.400,69,linear interpolation
+35,73.000,73,linear interpolation
+36,76.600,77,linear interpolation
+37,80.200,80,linear interpolation
+38,83.800,84,linear interpolation
+39,87.400,87,linear interpolation
+40,91.000,91,measured
+41,95.800,96,linear interpolation
+42,100.600,101,linear interpolation
+43,105.400,105,linear interpolation
+44,110.200,110,linear interpolation
+45,115.000,115,linear interpolation
+46,119.800,120,linear interpolation
+47,124.600,125,linear interpolation
+48,129.400,129,linear interpolation
+49,134.200,134,linear interpolation
+50,139.000,139,measured
+51,145.300,145,linear interpolation
+52,151.600,152,linear interpolation
+53,157.900,158,linear interpolation
+54,164.200,164,linear interpolation
+55,170.500,171,linear interpolation
+56,176.800,177,linear interpolation
+57,183.100,183,linear interpolation
+58,189.400,189,linear interpolation
+59,195.700,196,linear interpolation
+60,202.000,202,measured
+61,209.900,210,linear interpolation
+62,217.800,218,linear interpolation
+63,225.700,226,linear interpolation
+64,233.600,234,linear interpolation
+65,241.500,242,linear interpolation
+66,249.400,249,linear interpolation
+67,257.300,257,linear interpolation
+68,265.200,265,linear interpolation
+69,273.100,273,linear interpolation
+70,281.000,281,measured
+71,290.600,291,linear interpolation
+72,300.200,300,linear interpolation
+73,309.800,310,linear interpolation
+74,319.400,319,linear interpolation
+75,329.000,329,linear interpolation
+76,338.600,339,linear interpolation
+77,348.200,348,linear interpolation
+78,357.800,358,linear interpolation
+79,367.400,367,linear interpolation
+80,377.000,377,measured
+81,388.700,389,linear interpolation
+82,400.400,400,linear interpolation
+83,412.100,412,linear interpolation
+84,423.800,424,linear interpolation
+85,435.500,436,linear interpolation
+86,447.200,447,linear interpolation
+87,458.900,459,linear interpolation
+88,470.600,471,linear interpolation
+89,482.300,482,linear interpolation
+90,494.000,494,measured
+91,508.000,508,linear interpolation
+92,522.000,522,linear interpolation
+93,536.000,536,linear interpolation
+94,550.000,550,linear interpolation
+95,564.000,564,linear interpolation
+96,578.000,578,linear interpolation
+97,592.000,592,linear interpolation
+98,606.000,606,linear interpolation
+99,620.000,620,linear interpolation
+100,634.000,634,measured

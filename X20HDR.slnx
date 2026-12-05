@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="X20HDR.csproj" />
+  <Project Path="X20HDR.Tests/X20HDR.Tests.csproj" />
+</Solution>

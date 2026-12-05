@@ -1,0 +1,32 @@
+name: Build X20HDR WPF and installer
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.404
+      - run: dotnet restore X20HDR.slnx
+      - run: dotnet build X20HDR.slnx -c Release --no-restore
+      - run: dotnet test X20HDR.Tests/X20HDR.Tests.csproj -c Release --no-build
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          winget install --id JRSoftware.InnoSetup.7 --version 7.1.1 --exact --silent --accept-source-agreements --accept-package-agreements
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup installation failed" }
+      - name: Build self-contained installer
+        shell: powershell
+        run: .\build-installer.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: X20HDR-WPF-Setup
+          path: Installer/Output/*.exe
+          if-no-files-found: error
+

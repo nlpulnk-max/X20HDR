@@ -1,0 +1,112 @@
+<Page
+    x:Class="X20HDR.Views.Pages.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+    Title="Settings"
+    TextElement.Foreground="{DynamicResource TextFillColorPrimaryBrush}">
+
+    <ScrollViewer x:Name="RootScroller" VerticalScrollBarVisibility="Auto" PanningMode="VerticalFirst">
+        <StackPanel Margin="24,16,24,24" MaxWidth="820">
+
+            <!-- Personalization -->
+            <TextBlock Text="Personalization" FontSize="13" FontWeight="SemiBold"
+                       Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                       Margin="0,0,0,8"/>
+
+            <ui:Card Margin="0,0,0,8">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="200"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="App Theme" FontWeight="SemiBold" FontSize="14"/>
+                        <TextBlock Text="Choose Light or Dark, or follow the Windows system setting."
+                                   FontSize="12" Opacity="0.7" Margin="0,3,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                    <ComboBox Grid.Column="1" VerticalAlignment="Center"
+                              ItemsSource="{Binding Themes}"
+                              SelectedIndex="{Binding SelectedThemeIndex}"/>
+                </Grid>
+            </ui:Card>
+
+            <!-- Behavior -->
+            <TextBlock Text="Behavior" FontSize="13" FontWeight="SemiBold"
+                       Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                       Margin="0,16,0,8"/>
+
+            <ui:Card Margin="0,0,0,8">
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="Start with Windows" FontWeight="SemiBold" FontSize="14"/>
+                        <TextBlock Text="{Binding AutostartStatusText}"
+                                   FontSize="12" Opacity="0.7" Margin="0,3,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                    <ui:ToggleSwitch Grid.Column="1" VerticalAlignment="Center"
+                                     IsChecked="{Binding AutostartInstalled}"
+                                     IsEnabled="{Binding CanChangeAutostart}"/>
+                </Grid>
+            </ui:Card>
+
+            <ui:Card Margin="0,0,0,8">
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="Minimize to Tray" FontWeight="SemiBold" FontSize="14"/>
+                        <TextBlock Text="When closing the window, minimize to the system tray instead of exiting."
+                                   FontSize="12" Opacity="0.7" Margin="0,3,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                    <ui:ToggleSwitch Grid.Column="1" VerticalAlignment="Center"
+                                     IsChecked="{Binding MinimizeToTray}"/>
+                </Grid>
+            </ui:Card>
+
+            <ui:Card Margin="0,0,0,8">
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="Start Minimized" FontWeight="SemiBold" FontSize="14"/>
+                        <TextBlock Text="Launch X20HDR directly to the system tray without showing the window."
+                                   FontSize="12" Opacity="0.7" Margin="0,3,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                    <ui:ToggleSwitch Grid.Column="1" VerticalAlignment="Center"
+                                     IsChecked="{Binding StartMinimized}"/>
+                </Grid>
+            </ui:Card>
+
+            <!-- About -->
+            <TextBlock Text="About" FontSize="13" FontWeight="SemiBold"
+                       Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                       Margin="0,0,0,8"/>
+
+            <ui:Card>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Image Width="48" Height="48" Margin="0,0,16,0"
+                           Source="pack://application:,,,/X20HDR.png"
+                           RenderOptions.BitmapScalingMode="HighQuality"/>
+
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="X20HDR" FontSize="16" FontWeight="SemiBold"/>
+                            <TextBlock Text="v1.0"
+                                       FontSize="11" Opacity="0.45"
+                                       VerticalAlignment="Bottom" Margin="8,0,0,2"/>
+                        </StackPanel>
+                        <TextBlock Text="Automatic HDR content brightness compensation for HDR displays"
+                                   FontSize="12" Opacity="0.7" Margin="0,4,0,0"/>
+                        <TextBlock Text="Optimized for ROG Xbox Ally X20"
+                                   FontSize="11" Opacity="0.5" Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Grid>
+            </ui:Card>
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>
